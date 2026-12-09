@@ -17,7 +17,7 @@ I'm a CTF player from Japan.
 <!--START_SECTION:waka-->
 
 ```go
-From: 20 August 2024 - To: 06 December 2026
+From: 20 August 2024 - To: 07 December 2026
 
 Total Time: 209 hrs 23 mins
 
