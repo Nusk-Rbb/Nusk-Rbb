@@ -17,15 +17,15 @@ I'm a CTF player from Japan.
 <!--START_SECTION:waka-->
 
 ```go
-From: 20 August 2024 - To: 13 December 2026
+From: 20 August 2024 - To: 14 December 2026
 
-Total Time: 209 hrs 23 mins
+Total Time: 209 hrs 30 mins
 
-Go                         40 hrs 14 mins        ████▓░░░░░░░░░░░░░░░░░░░░   18.01 %
-Markdown                   38 hrs 26 mins        ████▒░░░░░░░░░░░░░░░░░░░░   17.21 %
+Go                         40 hrs 14 mins        ████▓░░░░░░░░░░░░░░░░░░░░   18.00 %
+Markdown                   38 hrs 26 mins        ████▒░░░░░░░░░░░░░░░░░░░░   17.20 %
 PHP                        22 hrs 45 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.19 %
 Nix                        17 hrs 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 %
-Other                      13 hrs 58 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.26 %
+Other                      13 hrs 59 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.26 %
 ```
 
 <!--END_SECTION:waka-->
