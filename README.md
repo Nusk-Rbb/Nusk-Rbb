@@ -3,7 +3,11 @@
 I'm a CTF player from Japan.
 
 ## Github Stats
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nusk-Rbb&theme=default)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gitotal.com/card/Nusk-Rbb.svg?layout=grid&theme=dark" />
+  <img src="https://gitotal.com/card/Nusk-Rbb.svg?layout=grid" alt="gitotal stats" />
+</picture>
+
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nusk-Rbb&theme=default&exclude=bash)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nusk-Rbb&theme=default&exclude=bash)
 
